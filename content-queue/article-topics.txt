@@ -2,7 +2,6 @@
 # category must be one of: festival, person, history, observance, facts
 # scripts/daily-article.ts pops the top line each day and removes it after
 # publishing. Lines starting with # are ignored. Add more any time.
-festival|ইদ-উল-ফিতর ও বাঙালি মুসলিমদের উৎসব
 festival|পুণ্যিপুকুর ব্রত
 festival|সেঁজুতি ব্রত
 festival|দুর্গোৎসবের কার্নিভাল (আধুনিক)
