@@ -2,7 +2,6 @@
 # category must be one of: festival, person, history, observance, facts
 # scripts/daily-article.ts pops the top line each day and removes it after
 # publishing. Lines starting with # are ignored. Add more any time.
-history|হাওড়া ব্রিজের ইতিহাস
 history|কলকাতা বিশ্ববিদ্যালয়ের ইতিহাস
 history|সুন্দরবনের ইতিহাস ও কিংবদন্তি
 history|তাম্রলিপ্ত বন্দর নগরীর ইতিহাস
